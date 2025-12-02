@@ -1,0 +1,7 @@
+*.hex
+*.elf
+*.o
+Debug/
+Release/
+*.xml
+*.cproj
